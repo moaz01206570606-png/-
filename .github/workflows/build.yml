@@ -14,5 +14,5 @@ jobs:
       - run: npm run dist
       - uses: actions/upload-artifact@v4
         with:
-          name: Quran-exe
-          path: dist/Quran.exe
+          name: الصلاة اولا-exe
+          path: dist/الصلاة اولا-exe
